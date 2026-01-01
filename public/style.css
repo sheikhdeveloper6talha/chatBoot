@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+}
+.render{
+    width: 80%;
+    height: 500px;
+    margin: 1% auto;
+    background: rgb(245, 244, 244);
+border-radius: 5px;
+overflow-y: auto;
+overflow-x: hidden;
+scrollbar-width: thin;
+scroll-behavior: smooth;
+display: flex;
+flex-direction: column;
+padding: 40px;
+gap: 20px;
+}
+.render p{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+border-radius: 5px;
+min-width: 100px;
+}
+.render p span:nth-child(2){
+    font-size: 0.7em;
+    
+}
+
+
+.inputFiled{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.inputFiled input{
+    width: 70%;
+    padding: 10px;
+    outline: none;
+    border: none;
+    border: 1px solid rgb(189, 187, 187);
+    border-radius: 5px;
+}
+h1{
+    text-align: center;
+    color: #333;
+    margin: 10px;
+}
