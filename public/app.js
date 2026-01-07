@@ -1,7 +1,7 @@
 let inputBtn = document.getElementById('inputBtn')
 let renderDiv = document.getElementById('render')
-let askUsres = ['Asslamoalikum' , 'kaise hu tum' , 'me bhi thek hu' ,  'phle y batwo tum kon hu' , 'Acha tu tum ek chatboot hu' , 'acha chalo thek hai phir milte hain']
-let replyUsres = ['walikumassalm' , 'me thek ap kaise hu' , 'me tumahri madad kaise karskat hu' ,  'me ek chatboot hu Ai ' , 'g me ek chatboot hun' , 'okay thek hai take care']
+let askUsres = ['Asslamoalikum' , 'kaise hu tum' , 'me bhi thek hu' ,  'phle y batwo tum kon hu' , 'Acha tu tum ek chatbot hu' , 'acha chalo thek hai phir milte hain']
+let replyUsres = ['walikumassalm' , 'me thek ap kaise hu' , 'me tumahri madad kaise karskat hu' ,  'me ek chatbot hu Ai ' , 'g me ek chatbot hun' , 'okay thek hai take care']
 
 let toogle = false
 inputBtn.addEventListener('change' , (e)=>{
@@ -29,5 +29,6 @@ const reply = ()=>{
 
 }
     }
+
 
     
